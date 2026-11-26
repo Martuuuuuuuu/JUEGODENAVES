@@ -39,3 +39,8 @@
 ### Capturas y pruebas
 - Se eliminó el archivo `.gitkeep` de la carpeta `capturas`.
 - Se reemplazó el archivo eliminado `.gitkeep` por la evidencia de la correcta compilación del programa `combate_consola.png` y `game_over_consola.png` que quise agregar yo.
+
+## [1.1.2] - 2026-11-16
+
+### Modificación del código fuente
+- Se agregó la función `score` dentro del código fuente `main.cpp` y se verificó su correcto funcionamiento.
