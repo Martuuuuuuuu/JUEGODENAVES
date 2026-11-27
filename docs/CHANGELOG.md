@@ -55,3 +55,8 @@
 
 ### Informe APA v7 y documentación
 - Se agregó el informe `InformeEEST1_LPR2026_ACT08_G03_v1.0.0` dentro de la carpeta `/docs`.
+
+## [1.2.1] - 2026-11-26
+
+### README.md 
+- Se agregó contenido definitivo en el archivo `README.md`.
