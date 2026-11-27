@@ -50,3 +50,8 @@
 ### Manuales
 - Se eliminó el archivo `.gitkeep` de la subcarpeta `manuales`.
 - Se reemplazó el archivo eliminado `.gitkeep` por los manuales requeridos `manual_programador_v1.0.0.pdf` y `manual_usuario_v1.0.0.pdf`. 
+
+## [1.5.0] - 2026-11-26
+
+### Informe APA v7 y documentación
+- Se agregó el informe `InformeEEST1_LPR2026_ACT08_G03_v1.0.0` dentro de la carpeta `/docs`.
