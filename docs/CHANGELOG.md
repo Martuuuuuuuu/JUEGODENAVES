@@ -44,3 +44,9 @@
 
 ### Modificación del código fuente
 - Se agregó la función `score` dentro del código fuente `main.cpp` y se verificó su correcto funcionamiento.
+
+## [1.4.0] - 2026-11-26
+
+### Manuales
+- Se eliminó el archivo `.gitkeep` de la subcarpeta `manuales`.
+- Se reemplazó el archivo eliminado `.gitkeep` por los manuales requeridos `manual_programador_v1.0.0.pdf` y `manual_usuario_v1.0.0.pdf`. 
